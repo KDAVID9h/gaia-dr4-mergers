@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+results/dr4/
+results/*/gaia_dr4_sample.csv
+results/*/kinematics.csv
