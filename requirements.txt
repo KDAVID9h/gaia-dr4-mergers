@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+astropy
+astroquery
+galpy
+torch      # optional: only for the neural-network step (--with-nn)
+pytest     # optional: only to run the tests
