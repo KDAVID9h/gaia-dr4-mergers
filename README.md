@@ -103,7 +103,7 @@ results/        demo outputs and validation.json
 * Dehnen 2000, *AJ* 119, 800 (effect of the bar on local velocities). Bovy 2015, *ApJS* 216, 29 (galpy).
 * Ester et al. 1996, KDD (DBSCAN). Pedregosa et al. 2011, *JMLR* 12, 2825 (scikit-learn). Ginsburg et al. 2019, *AJ* 157, 98 (astroquery).
 
-## Author and licence
+## Author
 
-<YOUR NAME>, <YOUR UNIVERSITY>. MIT licence (see `LICENSE`).
-AI assistance: this code was developed with the help of an AI assistant (Claude); the author is responsible for checking and understanding it.
+<Kossi David HOGNON>, <Kastamonu University>.
+AI assistance: this code was developed with the help of an AI assistant (Claude).
