@@ -105,5 +105,5 @@ results/        demo outputs and validation.json
 
 ## Author
 
-<Kossi David HOGNON>, <Kastamonu University>.
+Kossi David HOGNON, Kastamonu University.
 AI assistance: this code was developed with the help of an AI assistant (Claude).
